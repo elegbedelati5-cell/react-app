@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  @apply bg-black;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply font-bold;
+}
+
+h1 {
+  @apply text-5xl;
+}
+h2 {
+  @apply text-3xl;
+}
+h3 {
+  @apply text-2xl;
+}
+h4 {
+  @apply text-lg;
+}
+h5 {
+  @apply text-lg;
+}
+h6 {
+  @apply text-lg;
+}
+input, textarea{
+  @apply bg-transparent py-5 px-3 border-[1px] border-gray-200 rounded-lg
+}
+
+.primary-btn{
+  @apply bg-white hover:bg-black hover:border-[1px] hover:border-gray-200 text-black hover:text-white font-semibold text-lg ease-in duration-200 py-3
+}
+
+.error{
+  @apply text-red-500 text-lg
+}

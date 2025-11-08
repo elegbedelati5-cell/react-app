@@ -1,0 +1,7 @@
+.home-main{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 60%;
+    margin: 0px auto;
+}

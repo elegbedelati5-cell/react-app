@@ -1,0 +1,35 @@
+.home-list{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.home-list .news-row{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.home-list .news-card{
+    width: 32%;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid white;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.home-list .news-card .title{
+    font-size: 18px;
+}
+
+.home-list .news-card .author{
+    font-size: 12px;
+    color:#ccc ;
+}
+
+.home-list .news-card img{
+    height: 150px !important;
+}

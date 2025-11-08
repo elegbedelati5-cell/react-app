@@ -1,0 +1,19 @@
+.home-section-one{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    padding: 50px 0px;
+}
+
+.home-card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 2px dotted white;
+    padding: 20px;
+    border-radius: 20px;
+}
+.home-card:hover{
+    scale: 1.02;
+    transition: 0.3s ease-in;
+}
